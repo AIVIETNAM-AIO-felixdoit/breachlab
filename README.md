@@ -1,12 +1,13 @@
-![BreachLab showing a flooded valley and town](docs/02-flood.png)
+![Blue and white tile painting of a broken dam, with an orange levee keeping the flood out of a village](docs/banner.jpg)
 
 # BreachLab
 
 **BreachLab breaks a dam in your browser and shows when the flood reaches town, and whether your levee holds.**
 
-[![Live demo](https://img.shields.io/badge/demo-live-a83a10)](https://aivietnam-aio-felixdoit.github.io/breachlab/) ![TypeScript](https://img.shields.io/badge/TypeScript-solver-3178c6?logo=typescript&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-3D-black?logo=threedotjs) [![MIT](https://img.shields.io/badge/license-MIT-12395b)](LICENSE)
+[![Live demo](https://img.shields.io/badge/demo-live-a83a10)](https://aivietnam-aio-felixdoit.github.io/breachlab/) [![Demo video](https://img.shields.io/badge/video-1%20min%2041%20s-c4302b?logo=youtube&logoColor=white)](https://youtu.be/LrYUio8GaI0) ![TypeScript](https://img.shields.io/badge/TypeScript-solver-3178c6?logo=typescript&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-3D-black?logo=threedotjs) [![MIT](https://img.shields.io/badge/license-MIT-12395b)](LICENSE)
 
 - **[Live demo](https://aivietnam-aio-felixdoit.github.io/breachlab/)**: runs in the browser, no install
+- **[Demo video](https://youtu.be/LrYUio8GaI0)** (1 min 41 s)
 - Built for the Computational Science Challenge 2026 on Devpost
 
 ## The problem
